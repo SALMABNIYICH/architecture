@@ -1,0 +1,14 @@
+{
+  "file": "produits.csv",
+  "source": "Kaggle : « Brazilian E-Commerce Public Dataset by Olist » (échantillon de 2 000 commandes de 2017, tiré par preparer_brut.py)",
+  "producer": "Olist (boutique en ligne brésilienne), publié sur Kaggle",
+  "collection_date": "commandes de 2016 à 2018 ; échantillon limité à l'année 2017",
+  "license": "CC BY-NC-SA 4.0 (usage non commercial, citer Olist)",
+  "size": "119638 octets, 1671 lignes, 9 colonnes",
+  "personal_data": [],
+  "limitations": [
+    "Catégories écrites en portugais.",
+    "Noms de colonnes avec une faute d'origine (« lenght »).",
+    "Pas de nom de produit, seulement une catégorie et des mesures."
+  ]
+}

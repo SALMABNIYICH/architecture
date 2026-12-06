@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+openpyxl
+xlrd
+plotly
+psycopg2-binary
+pymongo
+pytest

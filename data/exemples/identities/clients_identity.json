@@ -1,0 +1,19 @@
+{
+  "source": "Données synthétiques générées pour le projet DataDoctor",
+  "producer": "Équipe DataDoctor",
+  "collection_date": "2026-04-20",
+  "license": "Projet pédagogique - usage interne",
+  "size": "1674 octets, 21 lignes, 8 colonnes",
+  "personal_data": [
+    "prenom",
+    "nom",
+    "email",
+    "telephone",
+    "ville",
+    "age"
+  ],
+  "limitations": [
+    "Données fictives et non représentatives de personnes réelles.",
+    "Les anomalies sont volontairement introduites pour tester DataDoctor."
+  ]
+}

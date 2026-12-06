@@ -1,0 +1,22 @@
+produit_id,nom_produit,categorie,prix,marque,statut
+P001,Laptop Pro 14,Informatique,"7999,00",HP,Actif
+P002,Souris Sans Fil,Informatique,"249,90",Logitech,Actif
+P003,Clavier Mécanique,Informatique,"699,00",Keychron,Actif
+P004,Écran 27 pouces,Informatique,"-2299,00",Dell,Actif
+P005,Casque Bluetooth,Audio,"899,00",Sony,Actif
+P006,Écouteurs TWS,Audio,"599,00",JBL,Actif
+P007,Smartphone X,Téléphonie,"5499,00",Samsung,Actif
+P008,Smartphone Y,Téléphonie,"3299,00",Xiaomi,Actif
+P009,Tablette 11,tablettes,"2899,00",Lenovo,Actif
+P010,Disque SSD 1To,Stockage,"999,00",Kingston,Actif
+P011,Clé USB 128Go,Stockage,"129,90",SanDisk,Actif
+P012,  Webcam Full HD  ,Accessoires,"449,00",Logitech,Actif
+P013,Imprimante Eco,Impression,"1599,00",Epson,Actif
+P014,Routeur WiFi 6,Réseau,"799,00",TP-Link,Actif
+P015,Batterie externe,Accessoires,"299,00",Anker,Actif
+P016,Chargeur USB-C,Accessoires,"179,90",UGREEN,Actif
+P017,Câble HDMI 2m,Accessoires,"89,00",,Actif
+P018,SSD Externe 2To,Stockage,"1699,00",Samsung,Actif
+P019,Microphone USB,Audio,"749,00",Fifine,Actif
+P020,Support Laptop,Accessoires,"199,00",Nillkin,Actif
+P002,Souris Sans Fil,Informatique,"249,90",Logitech,Actif

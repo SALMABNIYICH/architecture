@@ -1,0 +1,20 @@
+{
+  "dataset_name": "commandes.csv",
+  "description": "Historique synthétique des commandes e-commerce.",
+  "source": "Données synthétiques générées pour le projet DataDoctor",
+  "producer": "Équipe DataDoctor",
+  "collection_date": "2026-04-20",
+  "license": "Projet pédagogique - usage interne",
+  "format": "CSV UTF-8",
+  "size_bytes": 1143,
+  "personal_data": [
+    "client_id"
+  ],
+  "sensitive_or_identifying_fields": [
+    "client_id"
+  ],
+  "limitations": [
+    "Données fictives.",
+    "Une référence client inexistante et plusieurs anomalies sont volontairement présentes."
+  ]
+}

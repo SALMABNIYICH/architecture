@@ -1,0 +1,13 @@
+{
+  "file": "lignes_commande.csv",
+  "source": "Kaggle : « Brazilian E-Commerce Public Dataset by Olist » (échantillon de 2 000 commandes de 2017, tiré par preparer_brut.py)",
+  "producer": "Olist (boutique en ligne brésilienne), publié sur Kaggle",
+  "collection_date": "commandes de 2016 à 2018 ; échantillon limité à l'année 2017",
+  "license": "CC BY-NC-SA 4.0 (usage non commercial, citer Olist)",
+  "size": "302161 octets, 2251 lignes, 7 colonnes",
+  "personal_data": [],
+  "limitations": [
+    "Prix en réals brésiliens (BRL), pas en dirhams.",
+    "Une commande peut avoir plusieurs lignes (plusieurs produits)."
+  ]
+}

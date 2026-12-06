@@ -1,0 +1,16 @@
+{
+  "dataset_name": "produits.csv",
+  "description": "Catalogue synthétique de produits e-commerce.",
+  "source": "Données synthétiques générées pour le projet DataDoctor",
+  "producer": "Équipe DataDoctor",
+  "collection_date": "2026-04-20",
+  "license": "Projet pédagogique - usage interne",
+  "format": "CSV UTF-8",
+  "size_bytes": 1171,
+  "personal_data": [],
+  "sensitive_or_identifying_fields": [],
+  "limitations": [
+    "Données fictives.",
+    "Certaines anomalies sont volontaires : doublons, prix négatif, catégorie non uniformisée."
+  ]
+}

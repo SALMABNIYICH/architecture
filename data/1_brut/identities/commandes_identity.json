@@ -1,0 +1,15 @@
+{
+  "file": "commandes.csv",
+  "source": "Kaggle : « Brazilian E-Commerce Public Dataset by Olist » (échantillon de 2 000 commandes de 2017, tiré par preparer_brut.py)",
+  "producer": "Olist (boutique en ligne brésilienne), publié sur Kaggle",
+  "collection_date": "commandes de 2016 à 2018 ; échantillon limité à l'année 2017",
+  "license": "CC BY-NC-SA 4.0 (usage non commercial, citer Olist)",
+  "size": "352130 octets, 2000 lignes, 8 colonnes",
+  "personal_data": [
+    "customer_id"
+  ],
+  "limitations": [
+    "Échantillon aléatoire : 2 000 commandes sur environ 45 000 en 2017.",
+    "Dates de livraison absentes pour les commandes non livrées."
+  ]
+}

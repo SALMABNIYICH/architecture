@@ -1,0 +1,20 @@
+{
+  "dataset_name": "transactions.csv",
+  "description": "Historique synthétique des transactions financières liées aux commandes.",
+  "source": "Données synthétiques générées pour le projet DataDoctor",
+  "producer": "Équipe DataDoctor",
+  "collection_date": "2026-04-20",
+  "license": "Projet pédagogique - usage interne",
+  "format": "CSV UTF-8",
+  "size_bytes": 1512,
+  "personal_data": [
+    "client_id"
+  ],
+  "sensitive_or_identifying_fields": [
+    "client_id"
+  ],
+  "limitations": [
+    "Données fictives.",
+    "Les montants et statuts contiennent volontairement des anomalies de qualité."
+  ]
+}

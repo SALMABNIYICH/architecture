@@ -1,0 +1,21 @@
+﻿client_id,prenom,nom,email,telephone,ville,date_inscription,age
+C001,Amine,El Amrani,Amine.Elamrani@Example.Com,612345678,Tétouan,2026-01-15,24
+C002,Sara,Benali,Sara.Benali@Example.Com,623456789,Tanger,2026-01-18,29
+C003,Yassine,Alaoui,Yassine.Alaoui@Example.Com,634567890,Rabat,2026-01-21,31
+C004,Nour,Haddad,Nour.Haddad@Example.Com,645678901,Casablanca,2026-01-25,27
+C005,Imane,Fassi,Imane.Fassi@,656789012,Fès,2026-02-01,35
+C006,Omar,Berrada,Omar.Berrada@Example.Com,667890123,Marrakech,2026-02-04,42
+C007,Aya,Chakir,Aya.Chakir@Example.Com,678901234,Agadir,2026-02-09,22
+C008,Mehdi,Idrissi,Mehdi.Idrissi@Example.Com,689012345,Tétouan,2026-02-12,38
+C009,Salma,Ouazzani,Salma.Ouazzani@Example.Com,690123456,Tanger,2026-02-16,26
+C010,Hicham,Rami,Hicham.Rami@Example.Com,601234567,Rabat,2026-02-20,45
+C011,Meryem,Naciri,Meryem.Naciri@Example.Com,611122233,,2026-02-24,30
+C012,Adam,Zerouali,Adam.Zerouali@Example.Com,622233344,Casablanca,2026-03-01,19
+C013,Khadija,Amrani,Khadija.Amrani@Example.Com,633344455,Marrakech,2026-03-05,145
+C014,Ilyas,Tahiri,Ilyas.Tahiri@Example.Com,644455566,Agadir,2026-03-08,33
+C015,Lina,Mansouri,Lina.Mansouri@Example.Com,655566677,Tétouan,2026-03-11,28
+C016,Rachid,El Fadili,Rachid.Elfadili@Example.Com,666677788,Rabat,2026-03-15,40
+C017,Siham,Kabbaj,Siham.Kabbaj@Example.Com,677788899,Tanger,2026-03-18,36
+C018,Anas,Bouzid,Anas.Bouzid@Example.Com,688899900,Fès,2026-03-22,25
+C019,Wiam,Saidi,Wiam.Saidi@Example.Com,699900011,Casablanca,2026-03-25,32
+C020,Younes,Cherkaoui,Younes.Cherkaoui@Example.Com,600112233,Marrakech,2026-03-29,47

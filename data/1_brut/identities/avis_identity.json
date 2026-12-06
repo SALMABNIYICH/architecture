@@ -1,0 +1,17 @@
+{
+  "file": "avis.json",
+  "source": "Kaggle : « Brazilian E-Commerce Public Dataset by Olist » (échantillon de 2 000 commandes de 2017, tiré par preparer_brut.py)",
+  "producer": "Olist (boutique en ligne brésilienne), publié sur Kaggle",
+  "collection_date": "commandes de 2016 à 2018 ; échantillon limité à l'année 2017",
+  "license": "CC BY-NC-SA 4.0 (usage non commercial, citer Olist)",
+  "size": "581675 octets, 2001 documents, jusqu'à 6 champs",
+  "personal_data": [
+    "review_comment_message"
+  ],
+  "personal_data_note": "le commentaire est un texte libre : il peut contenir un prénom écrit par le client.",
+  "limitations": [
+    "Textes en portugais.",
+    "Beaucoup d'avis sans titre ni commentaire (seulement une note).",
+    "Seuls les clients volontaires laissent un avis."
+  ]
+}

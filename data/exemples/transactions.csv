@@ -1,0 +1,22 @@
+transaction_id,date_transaction,client_id,commande_id,type_transaction,montant,devise,statut
+T001,2026-04-01 09:12:00,C001,O001,Paiement,"7999,00",MAD,Acceptée
+T002,2026-04-01 10:04:00,C002,O002,Paiement,"1798,00",MAD,Acceptée
+T003,2026-04-02 11:25:00,C003,O003,Paiement,"3 299,00",MAD,En attente
+T004,2026-04-03 14:42:00,C004,O004,Paiement,"699,00",MAD,Acceptée
+T005,2026-04-04 16:10:00,C005,O005,Paiement,"5798,00",MAD,Acceptée
+T006,2026-04-05 17:33:00,C006,O006,Remboursement,"799,00",MAD,Acceptée
+T007,2026-04-06 09:48:00,C007,O007,Paiement,"1797,00",MAD,Acceptée
+T008,2026-04-07 13:05:00,C008,O008,Paiement,"999,00",mad,Acceptée
+T009,2026-04-08 15:21:00,C009,O009,Paiement,"898,00",MAD,En attente
+T010,2026-04-09 18:02:00,C010,O010,Paiement,"5499,00",MAD,Acceptée
+T011,2026-04-10 09:18:00,,O011,Paiement,"649,50",MAD,Acceptée
+T012,2026-04-11 12:44:00,C012,O012,Paiement,"359,80",MAD,Acceptée
+T013,2026-04-12 16:37:00,C013,O013,Paiement,"1699,00",MAD,acceptee
+T014,2026-04-13 10:29:00,C014,O014,Paiement,"749,00",MAD,Acceptée
+T015,2026-04-14 11:56:00,C015,O015,Paiement,"398,00",MAD,En attente
+T016,2026-04-15 15:08:00,C016,O016,Paiement,"2299,00",MAD,Acceptée
+T017,2026/04/16 17:20,C017,O017,Paiement,"1599,00",MAD,Acceptée
+T018,2026-04-17 09:31:00,C018,O018,Paiement,"356,00",MAD,Acceptée
+T019,2026-04-18 13:47:00,C019,O019,Paiement,"-499,80",MAD,Acceptée
+T020,2026-04-19 19:02:00,C020,O020,Paiement,"299,00",MAD,Acceptée
+T001,2026-04-01 09:12:00,C001,O001,Paiement,"7999,00",MAD,Acceptée
